@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<!-- Casca do site. O build troca os {{MARCADORES}} pelos valores de config (concurso.json). -->
+<title>{{TITULO}}</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="favicon.svg">
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+{{ESTILOS}}
+</style>
+
+<header class="top" id="topo">
+ <div class="bar">
+  <a class="bInicio" id="bInicio" href="#inicio" aria-label="Ir para a página inicial" title="Página inicial"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="dT" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F0444C"/><stop offset="1" stop-color="#D3172B"/></linearGradient><linearGradient id="dE" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E0202F"/><stop offset="1" stop-color="#B90F23"/></linearGradient><linearGradient id="dD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BE1125"/><stop offset="1" stop-color="#8E0A1A"/></linearGradient></defs><g stroke-linejoin="round" stroke-width="1.6"><path d="M16 2.5 28.5 9.2 16 16 3.5 9.2z" fill="url(#dT)" stroke="#E2303C"/><path d="M3.5 9.2 16 16v13.5L3.5 22.8z" fill="url(#dE)" stroke="#C9162A"/><path d="M28.5 9.2 16 16v13.5l12.5-6.7z" fill="url(#dD)" stroke="#A30D20"/></g><path d="M3.9 9.4 16 16l12.1-6.6M16 16v13" fill="none" stroke="#FF8A8F" stroke-opacity=".55" stroke-width=".55"/><g fill="#fff"><g transform="matrix(12.5 -6.7 12.5 6.8 3.5 9.2)"><circle cx="0.24" cy="0.3" r="0.105"/><circle cx="0.5" cy="0.3" r="0.105"/><circle cx="0.76" cy="0.3" r="0.105"/><circle cx="0.24" cy="0.7" r="0.105"/><circle cx="0.5" cy="0.7" r="0.105"/><circle cx="0.76" cy="0.7" r="0.105"/></g><g transform="matrix(12.5 6.8 0 13.5 3.5 9.2)"><circle cx="0.25" cy="0.25" r="0.115"/><circle cx="0.75" cy="0.25" r="0.115"/><circle cx="0.5" cy="0.5" r="0.115"/><circle cx="0.25" cy="0.75" r="0.115"/><circle cx="0.75" cy="0.75" r="0.115"/></g><g transform="matrix(12.5 -6.8 0 13.5 16 16)" opacity=".94"><circle cx="0.25" cy="0.25" r="0.115"/><circle cx="0.5" cy="0.5" r="0.115"/><circle cx="0.75" cy="0.75" r="0.115"/></g></g></svg></a>
+  <div class="brand">{{TITULO}}<small>{{SUBTITULO}}</small></div>
+  <div class="gwrap" id="gwrap"><div class="gsrch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="gq" type="search" placeholder="{{BUSCA}}" autocomplete="off" aria-label="Pesquisar em todo o site"><button class="gqx" id="gqx" aria-label="Limpar pesquisa" type="button">×</button></div><div class="gres" id="gres" hidden></div></div>
+  <span class="sync" id="sync"><i></i><span>só neste aparelho</span></span>
+  <button class="iconbtn" id="themeBtn" aria-label="Alternar tema claro ou escuro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+  <a class="bCaderno" id="bCaderno" href="#materias"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v18H6.5A1.5 1.5 0 0 1 5 19.5z"/><path d="M5 18h14"/><path d="M9 7.5h6M9 11h6"/></svg>Matérias</a>
+  <a class="bHoje" id="bHoje" href="#hoje">Hoje</a>
+  <button class="sidebtn" id="sideBtn" aria-label="Abrir o menu de seções" aria-controls="side" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Seções</span><i class="sidedot" id="sideDot" hidden></i></button>
+ </div>
+</header>
+<div class="sideveil" id="sideVeil"></div>
+<aside class="side" id="side" aria-label="Seções do site"><div class="sidehd"><b>Seções</b><button class="iconbtn" id="sideX" aria-label="Fechar menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+ <nav class="tabs" id="tabs">
+  <a href="#inicio" data-r="inicio">Início</a>
+  <a href="#hoje" data-r="hoje">Hoje</a>
+  <a href="#busca" data-r="busca">Busca</a>
+  <a href="#cronograma" data-r="cronograma">Cronograma</a>
+  <a href="#painel" data-r="painel">Evolução</a>
+  <a href="#fonte" data-r="fonte">Fonte</a>
+  <a href="#materias" data-r="materias">Matérias</a>
+  <a href="#normativos" data-r="normativos">Normativos</a>
+  <a href="#simulados" data-r="simulados">Simulado</a>
+  <a href="#super" data-r="super" hidden>Super revisão</a>
+  <a href="#config" data-r="config">Configurações</a>
+  <!-- fora do menu (pedido de quem administra): as páginas continuam abrindo pelo endereço e os dados ficam -->
+  <a href="#revisoes" data-r="revisoes" hidden>Revisões</a>
+  <a href="#flashcards" data-r="flashcards" hidden>Flashcards</a>
+  <a href="#feynman" data-r="feynman" hidden>Feynman</a>
+  <a href="#discursivas" data-r="discursivas" hidden>Discursivas</a>
+  <a href="#mapa" data-r="mapa" hidden>Mapa mental</a>
+  <a href="#explicacoes" data-r="explicacoes" hidden>Explicações salvas</a>
+  <a href="#caderno" data-r="caderno" hidden>Caderno</a>
+  <a href="#erros" data-r="erros" hidden>Caderno de Erros</a>
+ </nav>
+</aside>
+<div class="wrap"><main id="app"></main>
+<footer>{{RODAPE}}</footer>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script>(()=>{const q=x=>document.querySelector(x),b=document.body,btn=q("#sideBtn"),K="{{ID}}-side",W=1180;if(!btn)return;
+const set=(o,keep)=>{b.classList.toggle("side-open",o);btn.setAttribute("aria-expanded",o?"true":"false");if(keep){try{localStorage.setItem(K,o?"1":"0");}catch(e){}}};
+set(false);
+const gw=q("#gwrap"),gwAntes=gw&&gw.nextElementSibling,buscaNoLugar=()=>{if(!gw)return;if(innerWidth<760){if(gw.parentNode!==q("#side"))q("#side").insertBefore(gw,q("#side").firstChild);}else if(gw.parentNode!==gwAntes.parentNode)gwAntes.parentNode.insertBefore(gw,gwAntes);};buscaNoLugar();addEventListener("resize",buscaNoLugar);
+btn.onclick=()=>set(!b.classList.contains("side-open"),true);q("#sideX").onclick=()=>set(false,true);q("#sideVeil").onclick=()=>set(false,true);
+q("#side").addEventListener("click",e=>{if(e.target.closest("a,.gr,.ggen"))set(false);});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&b.classList.contains("side-open")&&!document.querySelector(".askbg"))set(false,true);});
+document.addEventListener("click",e=>{if(!b.classList.contains("side-open")||document.querySelector(".askbg"))return;const p=e.composedPath();if(p.includes(q("#side"))||p.includes(btn))return;set(false,true);});
+const upd=()=>{const d=q("#sideDot"),h=!q("#tabs a b");if(d.hidden!==h)d.hidden=h;};
+new MutationObserver(upd).observe(q("#tabs"),{subtree:true,attributes:true,childList:true,characterData:true});upd();})();</script>
+
+<button class="totop" id="toTop" type="button" aria-label="Voltar ao topo" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>

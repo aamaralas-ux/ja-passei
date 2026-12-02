@@ -1,0 +1,53 @@
+{
+  "_comentario": "Prova modelo comentada (opcional). Marcas no texto: ==termo técnico== (amarelo), ++dado do caso++ (verde), ~~conectivo~~ (sublinhado).",
+  "q1": {
+    "tema": "Fundamentos do Método",
+    "txt": "Estudar muito não é o mesmo que estudar bem: a forma de revisar decide o que fica na memória no dia da prova.",
+    "cmd": "Considerando que o texto apresentado tem caráter unicamente motivador, redija um texto dissertativo acerca do efeito de testagem. Ao elaborar seu texto, aborde, necessariamente, os seguintes aspectos:",
+    "asp": [
+      {"t": "o conceito de efeito de testagem;", "pts": 9},
+      {"t": "a comparação com a releitura;", "pts": 9},
+      {"t": "uma aplicação na rotina de estudo para concurso.", "pts": 9}
+    ],
+    "leitura": [
+      ["“o conceito de efeito de testagem”", "Definir e citar a base: tentar lembrar fortalece a memória mais do que rever."],
+      ["“a comparação com a releitura”", "O comando pede comparação, não duas definições soltas: diga qual rende mais e por quê."],
+      ["“uma aplicação na rotina”", "Um exemplo concreto basta, com como e quando fazer."]
+    ],
+    "plano": [["Introdução", "4", "Tema + conceito central."], ["Aspecto a", "7", "Definição e base empírica."], ["Aspecto b", "7", "Comparação com a releitura e ilusão de familiaridade."], ["Aspecto c", "7", "Flashcards C/E com certeza e intervalos crescentes."], ["Conclusão", "3", "Amarração, sem ideia nova."]],
+    "resp": [
+      {"txt": "O ==efeito de testagem== é o ganho de memória obtido quando o estudante ==tenta recordar== um conteúdo, em vez de apenas revê-lo.", "tag": "Introdução", "feito": "Definiu o conceito na primeira frase.", "como": "Frase-tese curta com o termo técnico.", "banca": "Domínio do conteúdo desde a abertura."},
+      {"txt": "Estudos de Roediger e Karpicke (2006) mostraram que alunos testados lembravam mais do texto, uma semana depois, do que alunos que o releram. ~~Assim~~, a recordação funciona como treino, e não só como medida.", "tag": "Aspecto a", "feito": "Deu a base empírica.", "como": "Autor e ano, sem inventar números.", "banca": "Fundamentação."},
+      {"txt": "A ==releitura==, ~~por outro lado~~, gera ==ilusão de familiaridade==: o texto parece conhecido, mas não é recuperado sem apoio. ~~Por isso~~, rende menos que a recordação.", "tag": "Aspecto b", "feito": "Comparou e explicou a causa.", "como": "Conectivos de contraste e conclusão.", "banca": "Atende ao verbo do comando (comparar)."},
+      {"txt": "Na rotina, o estudante pode responder ==itens certo ou errado== logo após cada assunto, indicar sua ==certeza== e revisar os itens em ==intervalos crescentes==. ~~Desse modo~~, testagem e espaçamento se somam.", "tag": "Aspecto c e conclusão", "feito": "Aplicou e concluiu.", "como": "Exemplo concreto e frase de fechamento.", "banca": "Aplicação prática e estrutura completa."}
+    ],
+    "pontos": [["a) conceito", "9", "Definição e base empírica nos dois primeiros parágrafos."], ["b) comparação", "9", "Releitura x recordação, com a causa."], ["c) aplicação", "9", "Rotina com itens, certeza e intervalos."]]
+  },
+  "q2": {
+    "tema": "Prova e Discursiva",
+    "titulo": "A candidata que chutava",
+    "caso": [
+      "Carla fez um simulado de 60 itens certo ou errado. Acertou 34, errou 20 e deixou 6 em branco. Das respostas marcadas como chute, acertou 8 e errou 10."
+    ],
+    "tabela": {"tit": "Resultado de Carla", "cols": ["Situação", "Itens"], "rows": [["Certos", "34"], ["Errados", "20"], ["Em branco", "6"], ["Chutes certos", "8"], ["Chutes errados", "10"]]},
+    "cmd": "Considerando a situação hipotética apresentada, redija um texto dissertativo em que você aborde, necessariamente, os seguintes aspectos:",
+    "asp": [
+      {"t": "o cálculo da nota líquida;", "pts": 20},
+      {"t": "o efeito dos chutes sobre a nota;", "pts": 20},
+      {"t": "a recomendação para o próximo simulado.", "pts": 20}
+    ],
+    "leitura": [
+      ["“o cálculo da nota líquida”", "Mostrar a conta com os dados do caso."],
+      ["“o efeito dos chutes”", "Isolar os chutes e dizer quanto custaram."],
+      ["“a recomendação”", "Ação concreta, ligada à calibração."]
+    ],
+    "plano": [["Introdução", "4", "Regra de pontuação."], ["Aspecto a", "12", "Conta da nota líquida."], ["Aspecto b", "14", "Saldo dos chutes."], ["Aspecto c", "14", "Calibração e decisão de deixar em branco."], ["Conclusão", "4", "Síntese."]],
+    "resp": [
+      {"txt": "Na prova de ==certo ou errado==, cada acerto soma um ponto, cada erro desconta um ponto e o ==branco vale zero==.", "tag": "Introdução", "feito": "Apresentou a regra.", "como": "Uma frase, sem rodeio.", "banca": "Contextualiza o cálculo."},
+      {"txt": "Carla obteve ++34 acertos++ e ++20 erros++; ~~portanto~~, sua ==nota líquida== foi de 34 − 20 = 14 pontos.", "tag": "Aspecto a", "feito": "Calculou com os dados do caso.", "como": "Conta explícita.", "banca": "Aplicação ao caso."},
+      {"txt": "Os chutes renderam ++8 acertos++ e ++10 erros++, ou seja, saldo de −2. ~~Se~~ tivesse deixado esses itens em branco, a nota subiria para 16.", "tag": "Aspecto b", "feito": "Isolou o efeito dos chutes.", "como": "Comparação com o cenário alternativo.", "banca": "Análise, não só descrição."},
+      {"txt": "Recomenda-se usar a ==calibração da certeza==: responder apenas nos níveis em que o acerto supera 50%. ~~Assim~~, o branco passa a ser estratégia.", "tag": "Aspecto c e conclusão", "feito": "Recomendou ação concreta.", "como": "Critério objetivo.", "banca": "Encaminhamento proporcional."}
+    ],
+    "pontos": [["a) nota líquida", "20", "Conta 34 − 20 = 14."], ["b) chutes", "20", "Saldo −2 e cenário com branco."], ["c) recomendação", "20", "Calibração com critério de 50%."]]
+  }
+}

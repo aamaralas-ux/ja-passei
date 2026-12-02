@@ -1,0 +1,84 @@
+[
+  {
+    "n": 1,
+    "foco": 1,
+    "q1": {
+      "tema": "Fundamentos do Método",
+      "txt": "Muitos candidatos passam horas relendo o material e se surpreendem ao esquecer quase tudo poucas semanas depois. A forma de revisar pesa tanto quanto o tempo dedicado.",
+      "cmd": "Considerando que o texto apresentado tem caráter unicamente motivador, redija um texto dissertativo acerca da repetição espaçada como técnica de estudo. Ao elaborar seu texto, aborde, necessariamente, os seguintes aspectos:",
+      "asp": [
+        {"t": "o conceito de repetição espaçada e a curva do esquecimento;", "pts": 9},
+        {"t": "a diferença entre recordar e reler;", "pts": 9},
+        {"t": "o papel do grau de certeza no agendamento das revisões.", "pts": 9}
+      ],
+      "esp": [
+        {"esperado": "Repetição espaçada é revisar o mesmo conteúdo em intervalos crescentes, marcados para pouco antes do esquecimento. A curva de Ebbinghaus mostra perda rápida nos primeiros dias; cada revisão bem-sucedida achata a curva e permite um intervalo maior.", "chaves": ["intervalos crescentes", "curva do esquecimento", "Ebbinghaus", "revisão antes de esquecer"], "erro": "Confundir repetição espaçada com revisar tudo todo dia."},
+        {"esperado": "Recordar é tentar lembrar sem olhar (testar-se); reler é rever o texto. A recordação fortalece a memória muito mais do que a releitura (efeito de testagem, Roediger e Karpicke, 2006), que gera ilusão de domínio por familiaridade.", "chaves": ["efeito de testagem", "recordação ativa", "ilusão de familiaridade"], "erro": "Dizer que reler bastante equivale a testar-se."},
+        {"esperado": "O grau de certeza separa o acerto sabido do acerto por sorte. Acerto com certeza aumenta o intervalo; chute ou erro devolve o item ao início. Assim o agendamento reflete o conhecimento real, não a sorte.", "chaves": ["certeza", "chute volta ao início", "calibração"], "erro": "Tratar chute certo como acerto firme."}
+      ],
+      "normas": ["Ebbinghaus (1885)", "Roediger e Karpicke (2006)", "Cepeda e colegas (2006)"]
+    },
+    "q2": {
+      "tema": "Fundamentos do Método",
+      "titulo": "A rotina de Ana",
+      "caso": [
+        "Ana estuda quatro horas por dia para um concurso cuja prova ocorrerá em 90 dias. Ela lê cada assunto uma vez, grifa quase todo o texto e só volta a ele na semana da prova.",
+        "Nos últimos 15 dias, Ana registrou 70% de acerto nos flashcards do assunto X, mas apenas 45% nas questões de banco do mesmo assunto. Ela marcou como 'chute' 30% das respostas certas."
+      ],
+      "tabela": {"tit": "Desempenho de Ana nos últimos 15 dias", "cols": ["Fonte", "Itens", "Acerto"], "rows": [["Flashcards do assunto X", "40", "70%"], ["Questões de banco do assunto X", "22", "45%"]]},
+      "cmd": "Considerando a situação hipotética apresentada, redija um texto dissertativo em que você aborde, necessariamente, os seguintes aspectos:",
+      "asp": [
+        {"t": "o diagnóstico da rotina de Ana à luz das técnicas de maior impacto;", "pts": 20},
+        {"t": "a classificação do assunto X segundo os critérios de domínio, com justificativa;", "pts": 20},
+        {"t": "um plano de ajuste para as próximas duas semanas.", "pts": 20}
+      ],
+      "esp": [
+        {"esperado": "A rotina se apoia em releitura e grifo excessivo, de baixa utilidade quando usados sozinhos, e concentra a revisão no fim, sem espaçamento. Falta recordação ativa e revisão espaçada.", "chaves": ["releitura", "grifo excessivo", "sem espaçamento", "recordação ativa"], "erro": "Elogiar a carga horária sem analisar o método."},
+        {"esperado": "Com 22 questões de banco, o critério usa o banco: 45% está abaixo de 60%, logo o assunto está em Reforço. O contraste entre 70% nos flashcards e 45% no banco indica falsa segurança, reforçada pelos chutes.", "chaves": ["Reforço", "abaixo de 60%", "falsa segurança", "20 itens de banco"], "erro": "Classificar como Atenção usando a média das duas fontes."},
+        {"esperado": "Plano: bloco extra de questões no assunto X, erros no Caderno com tipo de erro, Feynman com perguntas de contraste, revisões em intervalos crescentes e reavaliação após 20 novas questões.", "chaves": ["bloco extra", "caderno de erros", "Feynman", "intervalos crescentes", "reavaliar"], "erro": "Propor apenas 'estudar mais' sem técnica nem prazo."}
+      ],
+      "normas": ["Dunlosky e colegas (2013)", "Roediger e Karpicke (2006)"]
+    }
+  },
+  {
+    "n": 2,
+    "foco": 2,
+    "q1": {
+      "tema": "Técnicas Ativas",
+      "txt": "Explicar um assunto em voz alta, para alguém que não o conhece, costuma revelar o que ainda não foi entendido.",
+      "cmd": "Considerando que o texto apresentado tem caráter unicamente motivador, redija um texto dissertativo acerca da técnica de Feynman. Ao elaborar seu texto, aborde, necessariamente, os seguintes aspectos:",
+      "asp": [
+        {"t": "a técnica e sua finalidade;", "pts": 9},
+        {"t": "o formato de contraste entre conceitos vizinhos;", "pts": 9},
+        {"t": "o tratamento das explicações com nota baixa.", "pts": 9}
+      ],
+      "esp": [
+        {"esperado": "Explicar com as próprias palavras, sem jargão, como para um leigo, para expor lacunas de compreensão e corrigi-las.", "chaves": ["próprias palavras", "sem jargão", "lacunas"], "erro": "Reduzir a técnica a resumir o texto."},
+        {"esperado": "O contraste pede a diferença entre duas regras ou conceitos parecidos que a banca costuma trocar, cobrindo os dois lados e o ponto de diferença.", "chaves": ["diferença", "conceitos vizinhos", "troca da banca"], "erro": "Explicar só um dos conceitos."},
+        {"esperado": "Nota abaixo de 6 gera segunda chance imediata e revisões espaçadas em 3, 7, 10 e 14 dias; a média baixa rebaixa o assunto de Dominado para Atenção.", "chaves": ["segunda chance", "revisões espaçadas", "rebaixa para Atenção"], "erro": "Ignorar a nota baixa."}
+      ],
+      "normas": ["Feynman (técnica de ensino)"]
+    },
+    "q2": {
+      "tema": "Prova e Discursiva",
+      "titulo": "O simulado de domingo",
+      "caso": [
+        "No primeiro simulado, Bruno respondeu todos os 70 itens: acertou 40 e errou 30. Ele marcou 'chute' em 25 respostas, das quais acertou 11.",
+        "Na discursiva do mesmo dia, escreveu 58 linhas na Q2, teve nota de conteúdo 50 de 70 e cometeu 6 erros de língua."
+      ],
+      "tabela": null,
+      "cmd": "Considerando a situação hipotética apresentada, redija um texto dissertativo em que você aborde, necessariamente, os seguintes aspectos:",
+      "asp": [
+        {"t": "o cálculo e a análise da nota líquida das objetivas, considerando os chutes;", "pts": 20},
+        {"t": "o cálculo da nota da Q2 pela fórmula de desconto;", "pts": 20},
+        {"t": "recomendações para o próximo simulado.", "pts": 20}
+      ],
+      "esp": [
+        {"esperado": "Nota líquida = 40 − 30 = 10 itens. Entre os chutes, 11 acertos e 14 erros dão −3: chutar custou pontos. Deixar em branco os itens sem certeza teria elevado a nota.", "chaves": ["40 − 30", "nota líquida 10", "chutes −3", "branco"], "erro": "Somar só os acertos."},
+        {"esperado": "Nota = NC − k × NE ÷ TL = 50 − 14 × 6 ÷ 58 ≈ 48,55.", "chaves": ["50 − 14 × 6 ÷ 58", "48,55"], "erro": "Descontar um ponto por erro."},
+        {"esperado": "Usar a calibração para decidir quando responder, revisar os erros por tipo, cronometrar por fases e revisar o texto para reduzir erros de língua.", "chaves": ["calibração", "tipo de erro", "fases do cronômetro", "revisão do texto"], "erro": "Recomendar apenas responder mais rápido."}
+      ],
+      "normas": []
+    }
+  }
+]

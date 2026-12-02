@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "installCommand": "echo sem dependencias de build",
+  "buildCommand": "python3 ferramentas/build.py",
+  "outputDirectory": "dist"
+}

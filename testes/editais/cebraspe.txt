@@ -1,0 +1,31 @@
+GOVERNO DO ESTADO XY
+SECRETARIA DE ESTADO DA FAZENDA
+EDITAL Nº 1 – SEFAZ/XY, DE 2 DE MARÇO DE 2026
+CONCURSO PÚBLICO PARA PROVIMENTO DE VAGAS NOS CARGOS DE AUDITOR FISCAL DA RECEITA ESTADUAL E DE ANALISTA DE SISTEMAS
+1 DAS DISPOSIÇÕES PRELIMINARES
+1.1 O concurso público será regido por este edital e executado pelo Centro Brasileiro de Pesquisa em Avaliação e
+Seleção e de Promoção de Eventos (Cebraspe).
+2 DOS CARGOS
+CARGO 1: AUDITOR FISCAL DA RECEITA ESTADUAL
+REQUISITO: diploma de curso de graduação de nível superior em qualquer área.
+CARGO 2: ANALISTA DE SISTEMAS
+REQUISITO: diploma de curso de graduação em Tecnologia da Informação.
+14 DOS OBJETOS DE AVALIAÇÃO (CONTEÚDOS PROGRAMÁTICOS)
+14.1 HABILIDADES
+14.1.1 Os itens das provas poderão avaliar habilidades que vão além do mero conhecimento memorizado.
+14.2 CONHECIMENTOS
+14.2.1 CONHECIMENTOS BÁSICOS PARA TODOS OS CARGOS
+LÍNGUA PORTUGUESA: 1 Compreensão e interpretação de textos de gêneros
+variados. 2 Reconhecimento de tipos e gêneros textuais. 3 Domínio da ortografia oficial. 4 Domínio
+dos mecanismos de coesão textual. 4.1 Emprego de elementos de referenciação.
+NOÇÕES DE DIREITO CONSTITUCIONAL: 1 Constituição: conceito, objeto e classificações. 2 Direitos e
+garantias fundamentais. 3 Organização do Estado.
+14.2.2 CONHECIMENTOS ESPECÍFICOS
+CARGO 1: AUDITOR FISCAL DA RECEITA
+ESTADUAL
+CONTABILIDADE GERAL: 1 Conceitos, objetivos e finalidades da contabilidade. 2 Patrimônio: ativo, passivo e
+patrimônio líquido. 3 Balanço patrimonial. 4 Demonstração do resultado do exercício.
+DIREITO TRIBUTÁRIO: 1 Sistema Tributário Nacional. 2 Competência tributária. 3 Obrigação tributária;
+fato gerador. 4 Crédito tributário.
+CARGO 2: ANALISTA DE SISTEMAS
+ENGENHARIA DE SOFTWARE: 1 Engenharia de requisitos. 2 Testes de software.

@@ -1,0 +1,122 @@
+{
+"id": "regulamento-exemplo",
+"sig": "Regulamento Fictício (exemplo)",
+"tit": "Rotina de estudos – texto de demonstração, sem valor normativo",
+"grupo": "Exemplo",
+"b": [
+[
+"p",
+"REGULAMENTO FICTÍCIO DO MÉTODO DE ESTUDOS (texto de demonstração, sem valor normativo)"
+],
+[
+"h",
+"CAPÍTULO I – DAS DISPOSIÇÕES GERAIS"
+],
+[
+"p",
+"Art. 1º Este Regulamento disciplina a rotina de estudos da candidata, com base em revisão espaçada, recordação ativa e registro de erros.",
+{
+"lv": 0
+}
+],
+[
+"p",
+"Parágrafo único. As disposições deste Regulamento não substituem o edital do concurso.",
+{
+"lv": 1
+}
+],
+[
+"p",
+"Art. 2º Para os fins deste Regulamento, considera-se:",
+{
+"lv": 0
+}
+],
+[
+"p",
+"I - item: afirmação a ser julgada certa ou errada;",
+{
+"lv": 1
+}
+],
+[
+"p",
+"II - assunto concluído: aquele marcado como estudado no cronograma;",
+{
+"lv": 1
+}
+],
+[
+"p",
+"III - revisão: nova tentativa de recordar o conteúdo sem consulta.",
+{
+"lv": 1
+}
+],
+[
+"h",
+"CAPÍTULO II – DAS REVISÕES"
+],
+[
+"p",
+"Art. 3º Todo assunto concluído será revisado 1, 7, 14 e 30 dias após a conclusão.",
+{
+"lv": 0
+}
+],
+[
+"p",
+"§ 1º O item respondido com erro, em branco ou por chute retornará no dia seguinte.",
+{
+"lv": 1
+}
+],
+[
+"p",
+"§ 2º É vedado considerar dominado o assunto com menos de 20 itens ponderados.",
+{
+"lv": 1
+}
+],
+[
+"p",
+"§ 3º A candidata poderá antecipar revisões, mas não poderá adiá-las por mais de 2 dias.",
+{
+"lv": 1
+}
+],
+[
+"p",
+"Art. 4º O assunto com acerto inferior a 60% receberá bloco extra de 40 minutos, salvo se a prova ocorrer em até 3 dias.",
+{
+"lv": 0
+}
+],
+[
+"h",
+"CAPÍTULO III – DO CADERNO DE ERROS"
+],
+[
+"p",
+"Art. 5º Os erros dos assuntos em reforço serão registrados no Caderno de Erros, com o tipo de erro e a regra correta.",
+{
+"lv": 0
+}
+],
+[
+"p",
+"Parágrafo único. Somente serão registrados os erros ainda não enviados.",
+{
+"lv": 1
+}
+],
+[
+"p",
+"Art. 6º Este Regulamento entra em vigor na data de sua leitura.",
+{
+"lv": 0
+}
+]
+]
+}

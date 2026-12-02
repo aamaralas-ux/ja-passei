@@ -1,0 +1,51 @@
+{
+  "_comentario": "Mapa mental (opcional). ramos: [rótulo curto, título, subtítulo, árvore]. Nó: [texto, detalhe?, flags?, filhos?]; flags: 'h' = cai muito, 'p' = pegadinha. Até 8 ramos com cores próprias.",
+  "sobretitulo": "Repositório-modelo · técnicas de estudo",
+  "titulo": "Mapa mental do",
+  "destaque": "método",
+  "lead": "Os ramos do sistema, um por técnica. Toque num ramo no mapa para ir direto a ele; em cada ramo, toque num subitem para abrir o detalhe.",
+  "centro": ["Método", "de estudo"],
+  "introducao": false,
+  "prefixoRamo": "RAMO",
+  "fonte": "Exemplo autoral para demonstrar o componente. Troque por um mapa do seu edital em dados/mapa-mental.json.",
+  "ramos": [
+    ["Repetição espaçada", "Repetição espaçada", "Itens voltam antes de serem esquecidos", [
+      ["Caixas e intervalos", "1, 3, 7, 14, 30 e 60 dias; acerto com certeza sobe uma caixa.", "h"],
+      ["Erro, branco ou chute", "Voltam para a primeira caixa: o item reaparece amanhã.", "p"],
+      ["Fila diária", "Vencidos + até 20 novos dos assuntos concluídos + extras de assuntos em Atenção."]
+    ]],
+    ["Certeza", "Grau de certeza", "Certeza, acho ou chute depois de cada resposta", [
+      ["Calibração", "Compara o que você sentiu com o que acertou, por nível de certeza.", "h"],
+      ["Quando responder", "Na banca C/E, só vale responder onde o acerto passa de 50%."]
+    ]],
+    ["Critérios", "Critérios de domínio", "Dominado, Atenção, Reforço, Amostra pequena", [
+      ["Dominado", "80% ou mais com 20+ itens ponderados.", "h"],
+      ["Atenção", "60% a 79%: +10 itens na revisão de 24h."],
+      ["Reforço", "Abaixo de 60%: bloco extra e erros no Caderno.", "p"],
+      ["Pesos", "Banco vale 1; itens próprios valem 0,5 até o banco ter 20."]
+    ]],
+    ["Feynman", "Técnica de Feynman", "Explicar com as próprias palavras", [
+      ["Vagas", "Refazer, falsa segurança, nunca feito e menor domínio."],
+      ["Contraste", "Diferença entre conceitos vizinhos que a banca troca.", "p"],
+      ["Nota < 6", "Segunda chance e revisões em 3, 7, 10 e 14 dias."]
+    ]],
+    ["Normas", "Leitura ativa de normas", "Grifo com função, lacunas e memorização", [
+      ["Quatro cores", "Importante, conceito, exceção/pegadinha, prazo/número/competência."],
+      ["Modo lacunas", "Números e palavras-chave viram espaço para completar.", "h"],
+      ["Memorizar", "Fila com intervalos de 1, 3, 7, 15, 30 e 45 dias."]
+    ]],
+    ["Discursiva", "Discursivas", "Esqueleto, folha, padrão e nota", [
+      ["Fórmula", "Nota = NC − k × NE ÷ TL.", "h"],
+      ["Padrão de resposta", "Fica bloqueado até você escrever.", "p"],
+      ["Correção com o Claude", "Por aspecto, erros e linhas; aceita foto da folha."]
+    ]],
+    ["Simulados", "Simulados", "Formato da prova, nota líquida e pesos", [
+      ["Geração", "Itens inéditos por matéria, a partir do cronograma."],
+      ["Nota", "Acerto soma o peso, erro desconta, branco vale zero.", "h"]
+    ]],
+    ["Evolução", "Evolução", "Onde você está e para onde vai", [
+      ["Alertas", "Falsa segurança, queda de rendimento, Feynman baixo.", "p"],
+      ["Projeção", "Tendência da nota líquida até o dia da prova."]
+    ]]
+  ]
+}

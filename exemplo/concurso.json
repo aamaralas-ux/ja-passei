@@ -1,0 +1,27 @@
+{
+  "_comentario": "EXEMPLO NEUTRO. O conteúdo é o próprio método de estudo, só para o site funcionar de ponta a ponta. Para usar de verdade: copie esta pasta para dados/ e troque pelos dados do seu concurso. Tudo que não estiver aqui usa o padrão de ferramentas/build.py (PADROES).",
+  "id": "exemplo-metodo",
+  "titulo": "Plano de Estudos (exemplo)",
+  "selo": "EX",
+  "subtitulo": "Conteúdo de demonstração · troque em dados/",
+  "concurso": "Concurso Exemplo",
+  "cargo": "Cargo Exemplo",
+  "banca": "Cebraspe",
+  "inicio": "hoje",
+  "dataProva": "+90",
+  "provaResumo": "objetivas de manhã, discursiva à tarde",
+  "buscaPlaceholder": "Pesquisar: intervalo, certeza, lacuna…",
+  "rodape": "Site gerado a partir do repositório-modelo. Você marca o progresso aqui; a verificação diária (opcional) copia para o Notion. Os recursos com ✦ usam o Claude e gastam o seu limite de uso.",
+  "provas": [
+    {"id": "P1", "nome": "P1 Fundamentos", "descricao": "Fundamentos do método", "itens": 20, "peso": 1, "minimo": 4},
+    {"id": "P2", "nome": "P2 Técnicas", "descricao": "Técnicas ativas", "itens": 20, "peso": 1, "minimo": 6},
+    {"id": "P3", "nome": "P3 Prova", "descricao": "Prova e discursiva", "itens": 30, "peso": 2, "minimo": 18}
+  ],
+  "minimoObjetivas": 30,
+  "duracaoObjetivasMin": 120,
+  "bancoQuestoes": {"nome": "QConcursos", "url": "https://www.qconcursos.com/questoes-de-concursos/questoes?q={q}"},
+  "claude": {
+    "normasReferencia": "literatura de psicologia cognitiva sobre aprendizagem (Roediger e Karpicke, Dunlosky, Cepeda, Ebbinghaus)",
+    "conceitosVizinhos": "repetição espaçada x prática em bloco, recordação x releitura, certeza x acerto, item incompleto x item errado"
+  }
+}

@@ -1,0 +1,15 @@
+[
+  {"dia": 0, "horario": "08:00–09:20", "prova": "P1 Fundamentos", "tipo": "Questões", "materia": "Fundamentos do Método", "numero": 1, "subtema": "Repetição espaçada: intervalos que crescem com o acerto", "chave": "FM01"},
+  {"dia": 1, "horario": "08:00–09:20", "prova": "P1 Fundamentos", "tipo": "Questões", "materia": "Fundamentos do Método", "numero": 2, "subtema": "Grau de certeza e calibração", "chave": "FM02"},
+  {"dia": 2, "horario": "08:00–09:20", "prova": "P1 Fundamentos", "tipo": "Questões", "materia": "Fundamentos do Método", "numero": 3, "subtema": "Critérios de domínio: dominado, atenção, reforço e amostra pequena", "chave": "FM03"},
+  {"dia": 3, "horario": "08:00–09:20", "prova": "P2 Técnicas", "tipo": "Questões", "materia": "Técnicas Ativas", "numero": 1, "subtema": "Técnica de Feynman: explicar com as próprias palavras", "chave": "TA01"},
+  {"dia": 4, "horario": "08:00–09:20", "prova": "P2 Técnicas", "tipo": "Questões", "materia": "Técnicas Ativas", "numero": 2, "subtema": "Leitura ativa de normas: grifo com função e lacunas", "chave": "TA02"},
+  {"dia": 4, "horario": "16:00–17:30", "prova": "Discursiva", "tipo": "Discursiva", "titulo": "Discursiva 01 – Q1 complementar – 30 linhas – Fundamentos do Método", "discursiva": 1},
+  {"dia": 5, "horario": "08:00–09:20", "prova": "P2 Técnicas", "tipo": "Questões", "materia": "Técnicas Ativas", "numero": 3, "subtema": "Prática intercalada e erros como matéria-prima", "chave": "TA03"},
+  {"dia": 6, "horario": "08:00–10:00", "prova": "Revisão", "tipo": "Revisão", "titulo": "Revisão semanal 01 – caderno de erros e menores % de acerto"},
+  {"dia": 7, "horario": "08:00–09:20", "prova": "P3 Prova", "tipo": "Questões", "materia": "Prova e Discursiva", "numero": 1, "subtema": "Itens certo/errado e nota líquida", "chave": "PD01"},
+  {"dia": 8, "horario": "08:00–09:20", "prova": "P3 Prova", "tipo": "Questões", "materia": "Prova e Discursiva", "numero": 2, "subtema": "Discursiva: esqueleto, padrão de resposta e fórmula de nota", "chave": "PD02"},
+  {"dia": 9, "horario": "08:00–09:20", "prova": "P3 Prova", "tipo": "Questões", "materia": "Prova e Discursiva", "numero": 3, "subtema": "Simulados e gestão do tempo", "chave": "PD03"},
+  {"dia": 10, "horario": "08:00–10:00", "prova": "Revisão", "tipo": "Simulado", "titulo": "Simulado 01 – objetivas no formato da prova"},
+  {"dia": 10, "horario": "16:00–19:30", "prova": "Discursiva", "tipo": "Discursiva", "titulo": "Discursiva 02 – Q2 situação-problema – 60 linhas – Prova e Discursiva", "discursiva": 2}
+]

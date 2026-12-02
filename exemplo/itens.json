@@ -1,0 +1,53 @@
+{
+  "_comentario": "Itens certo/errado por assunto (chave do cronograma). Cada item: [afirmação, gabarito (true = CERTO), motivação, dificil (opcional)]. Também aceita objetos {afirmacao, gabarito, motivacao, dificil}. Escreva itens autorais: não copie questões de bancos pagos.",
+  "FM01": [
+    ["Na repetição espaçada deste sistema, um item respondido com certeza e acertado volta em intervalos cada vez maiores: 1, 3, 7, 14, 30 e 60 dias.", true, "Certo. Cada acerto com certeza sobe uma caixa, e cada caixa tem um intervalo maior. Os intervalos ficam em concurso.json (srs.intervalos)."],
+    ["Errar um item já dominado apenas reduz o intervalo pela metade, sem voltar ao início.", false, "Errado. Erro, branco ou chute mandam o item de volta para a primeira caixa: ele reaparece no dia seguinte."],
+    ["Revisões espaçadas fixam o conteúdo com menos tempo total de estudo do que a mesma quantidade de revisão concentrada num só dia.", true, "Certo. É o efeito do espaçamento (Cepeda e colegas, 2006): distribuir as revisões rende mais do que concentrá-las."],
+    ["Na fila diária, entram apenas os itens que vencem no dia; itens novos só aparecem quando a candidata os escolhe manualmente.", false, "Errado. A fila junta os itens vencidos, até 20 itens novos dos assuntos já concluídos e, se houver, 10 extras de assuntos em Atenção.", 1]
+  ],
+  "FM02": [
+    ["Depois de responder certo ou errado, o sistema pede o grau de certeza: certeza, acho ou chute.", true, "Certo. O grau de certeza separa o acerto sabido do acerto por sorte e alimenta o gráfico de calibração na aba Evolução."],
+    ["Um acerto marcado como chute conta como acerto firme e aumenta o intervalo de revisão.", false, "Errado. Chute é tratado como erro para fins de agendamento: o item volta no dia seguinte, porque o acerto não veio do conhecimento."],
+    ["Na banca de certo ou errado, responder só compensa quando, naquele nível de certeza, você acerta mais da metade das vezes.", true, "Certo. Como um erro anula um acerto, responder com menos de 50% de acerto naquele nível derruba a nota líquida."],
+    ["A calibração mede apenas a velocidade de resposta, sem relação com o percentual de acerto.", false, "Errado. A calibração compara o que você disse sentir (certeza, acho, chute) com o que aconteceu (acerto ou erro) em cada nível."]
+  ],
+  "FM03": [
+    ["Um assunto é considerado Dominado com 80% ou mais de acerto, desde que tenha pelo menos 20 itens ponderados.", true, "Certo. Abaixo de 20 itens ponderados o assunto fica em Amostra pequena, qualquer que seja o percentual."],
+    ["Entre 60% e 79% de acerto o assunto fica em Reforço, com bloco extra sugerido.", false, "Errado. De 60% a 79% é Atenção (mais itens na revisão de 24h). Reforço é abaixo de 60%, com bloco extra e erros enviados ao Caderno de Erros."],
+    ["Enquanto o assunto tem menos de 20 questões de banco, cada item próprio (flashcard) conta com peso 0,5.", true, "Certo. Questões de banco valem 1; itens próprios valem metade até o banco atingir a amostra mínima.", 1],
+    ["Uma nota baixa na técnica de Feynman não interfere no status de domínio do assunto.", false, "Errado. Média de Feynman abaixo de 6 rebaixa um assunto Dominado para Atenção: acertar itens sem saber explicar é sinal de falsa segurança."]
+  ],
+  "TA01": [
+    ["Na técnica de Feynman, a candidata explica o conceito com as próprias palavras, como se falasse com alguém leigo, e recebe nota de 0 a 10.", true, "Certo. A explicação sem jargão expõe as lacunas; a nota e o que faltou orientam a próxima revisão."],
+    ["Perguntas de Feynman com nota abaixo de 6 voltam em revisões espaçadas de 3, 7, 10 e 14 dias.", true, "Certo. Os intervalos ficam em concurso.json (feynman.revisoes), e há uma segunda chance logo após a correção."],
+    ["As perguntas do formato contraste pedem a definição isolada de um único conceito.", false, "Errado. O contraste pede a diferença entre duas regras ou conceitos parecidos que a banca costuma trocar."],
+    ["A vaga de falsa segurança escolhe assuntos com flashcard alto e questão de banco baixa.", true, "Certo. É o padrão de quem reconhece o texto mas não aplica o conceito na prova.", 1]
+  ],
+  "TA02": [
+    ["Na leitura ativa de normas, cada cor de grifo tem significado fixo: importante, conceito, exceção ou pegadinha, e prazo, número ou competência.", true, "Certo. Cor com função ajuda a lembrar pelo tipo de informação e evita grifar tudo."],
+    ["Reler e grifar, usados sozinhos, estão entre as técnicas de estudo mais eficazes segundo a revisão de Dunlosky e colegas (2013).", false, "Errado. Nessa revisão, reler e grifar ficaram entre as de menor utilidade quando usadas sozinhas; testar-se e espaçar ficaram entre as melhores."],
+    ["No modo lacunas, números, prazos e palavras como 'vedado' ou 'poderá' viram espaços para completar.", true, "Certo. O grifo vira teste de recordação, que fixa mais do que reler."],
+    ["O botão Memorizar agenda o dispositivo para uma única revisão, sete dias depois.", false, "Errado. Memorizar põe o dispositivo numa fila com intervalos crescentes (1, 3, 7, 15, 30 e 45 dias, configuráveis)."]
+  ],
+  "TA03": [
+    ["Prática intercalada é misturar assuntos ou normas parecidos na mesma sessão, em vez de esgotar um de cada vez.", true, "Certo. Misturar treina distinguir regras parecidas, que é o que a prova cobra."],
+    ["O Caderno de Erros recebe todos os erros de todos os assuntos, inclusive dos já dominados.", false, "Errado. A verificação diária envia ao Caderno os erros dos assuntos em Reforço, para concentrar a revisão onde o rendimento está baixo."],
+    ["Cada erro é classificado em um tipo: não sabia, confundi conceitos, pegadinha, falta de atenção ou tempo.", true, "Certo. O tipo de erro indica o remédio: estudar a matéria, comparar conceitos vizinhos, treinar a troca da banca, desacelerar ou cronometrar."]
+  ],
+  "PD01": [
+    ["Na nota líquida de certo ou errado, cada acerto soma o peso do item, cada erro desconta o mesmo valor e o branco vale zero.", true, "Certo. Por isso deixar em branco é uma decisão estratégica, ligada à calibração da certeza."],
+    ["Para a banca de certo ou errado, um item incompleto é sempre errado.", false, "Errado. Incompleto não é errado: o item pode omitir parte da regra e continuar certo, desde que o que afirma esteja correto.", 1],
+    ["Um item meio certo costuma começar correto e trocar um detalhe no final, como prazo, competência ou 'deve' por 'pode'.", true, "Certo. É a técnica mais comum do nível difícil: leia o item até o fim antes de julgar."]
+  ],
+  "PD02": [
+    ["Na discursiva, a nota é NC − k × NE ÷ TL, em que NC é o conteúdo, NE os erros de língua e TL as linhas escritas.", true, "Certo. O k muda por questão (no exemplo, 6 na Q1 e 14 na Q2) e fica em concurso.json (discursiva.questoes)."],
+    ["Abrir o padrão de resposta antes de escrever acelera o aprendizado e é o uso recomendado da ferramenta.", false, "Errado. O site bloqueia o padrão até você escrever: ler antes transforma o treino em leitura."],
+    ["O esqueleto distribui as linhas de cada aspecto conforme o peso de cada um no comando.", true, "Certo. A ferramenta Esqueleto sugere linhas proporcionais aos pontos de cada aspecto."]
+  ],
+  "PD03": [
+    ["Os simulados são gerados pelo Claude a partir dos tópicos do cronograma, com a distribuição de itens por matéria e os pesos de cada prova.", true, "Certo. A distribuição vem de concurso.json ou é calculada pela quantidade de assuntos de cada matéria."],
+    ["No simulado, o cronômetro não pode ser pausado depois de iniciado.", false, "Errado. O simulado pode ser pausado e retomado; as respostas ficam salvas e os itens ficam ocultos durante a pausa."],
+    ["Na prova real, vale reservar os últimos minutos para passar o gabarito.", true, "Certo. O site lembra de reservar cerca de 20 minutos para isso."]
+  ]
+}
